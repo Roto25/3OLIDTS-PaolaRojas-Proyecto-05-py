@@ -1,0 +1,7 @@
+Nombres: Paola
+Apellidos: Rojas
+Edad: 20 anos
+Estatura: 1.60 cm
+Telefono: 1234567890
+Genero: Mujer
+
